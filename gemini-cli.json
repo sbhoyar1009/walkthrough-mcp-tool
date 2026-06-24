@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "walkthrough-agent": {
+      "command": "node",
+      "args": ["dist/server.js"],
+      "cwd": ".",
+      "env": {
+        "GEMINI_API_KEY": "${GEMINI_API_KEY}"
+      }
+    }
+  }
+}
